@@ -1,0 +1,22 @@
+# Image sources (demo photography — replace with client's own photos before launch)
+
+- `bathroom-2.webp` — source page: https://www.jeffboico.com/resources/news/spa-inspired-bathroom-designs-long-island-homeowners-love-in-2026 ; image: https://cdn.prod.website-files.com/673badd10f15a32b26e6718a/6a3353bee8e0883a13bfb446_What%20Defines%20a%20Spa-Inspired%20Bathroom.webp
+- `cooking.jpg` — source page: https://klqsh.com/news/list/cid/5/52929 ; image: https://img.klqsh.com/upload/2025/0724/20250724085554_0_gn2plst8.jpg
+- `gas-hob.jpg` — source page: https://ginial.it/allaccio-del-gas-domestico/ ; image: https://ginial.it/wp-content/uploads/2023/03/natural-gas-burning-on-kitchen-gas-stove-in-the-da-2022-09-21-18-33-24-utc-scaled.jpg
+- `gas-stove.jpg` — source page: https://sizka.ru/gotovit/bez-duxovki/ ; image: https://i.pinimg.com/originals/3a/42/16/3a42165b44c65e03a57fa929062fd0e5.jpg
+- `geyser-electric.jpg` — source page: https://thegrandeur.in/best-geyser-in-india/ ; image: https://thegrandeur.in/wp-content/uploads/2025/01/best-geyser-in-India.jpg
+- `geyser-gas.jpg` — source page: https://www.amazon.com/dp/B0FFSZ4RPW/ref=as_li_ss_tl ; image: https://m.media-amazon.com/images/I/61IEdo9PV4L.jpg_BO30,255,255,255_UF750,750_SR1910,1000,0,C_QL100_.jpg
+- `hero-kitchen.webp` — source page: https://ideas-for-interior.com/kitchen-countertops-ideas-2026.html ; image: https://ideas-for-interior.com/wp-content/uploads/2026/01/large-format-stone-patternslarge-format-stone-patterns.webp
+- `hood-2.jpg` — source page: https://www.repair-my-appliance.uk/ ; image: https://primary.jwwb.nl/public/n/p/s/temp-xzyrgsohntvfvyqnlqlg/cooker-hood-standard.png
+- `hood.jpg` — source page: https://www.justdial.com/jdmart/Coimbatore/SS-316L-Austenitic-Stainless-Steel-Exhaust-Hood/pid-2018555142/0422PX422-X422-161003143103-F8L2?searchfrom=b2b_catalogue&flow= ; image: https://images.jdmagicbox.com/quickquotes/images_main/ss-316l-austenitic-stainless-steel-exhaust-hood-2018555142-xe2x7scv.jpg
+- `kitchen-2.webp` — source page: https://livedindecor.com/modern-white-kitchen-a-refreshing-space-for-everyday-living/ ; image: https://livedindecor.com/wp-content/uploads/2025/12/bright-and-airy-modern-white-kitchen-1.webp
+- `laundry.jpg` — source page: https://swieczkowy.pl/mala-lazienka-z-pralka-i-suszarka/ ; image: https://swieczkowy.pl/wp-content/uploads/2026/11/Mala-lazienka-z-pralka-i-suszarka-930x620.jpeg
+- `sanitary-2.jpg` — source page: https://suite101.com/30-master-bathroom-ideas/ ; image: https://images.suite101.com/wp-content/uploads/2026/03/Free-Standing-Tub.jpg
+- `sanitary.jpg` — source page: https://ttncc.com/gallery/ ; image: https://ttncc.com/wp-content/uploads/2024/08/tamilnadu-ceramic-showroom-gallery-22-scaled.jpg
+- `showroom.jpg` — source page: https://www.axis.bank.in/loans/loan-against-securities ; image: https://www.axis.bank.in/images/default-source/blogsimages/customer-testimonial-on-loan-against.jpg
+- `sink-2.jpg` — source page: https://casolia.com/farmhouse-interior-ideas/ ; image: https://casolia.com/img/image16_farmhouse-interior-ideas_install-a-farmhouse-sink.jpg
+- `sink.jpg` — source page: https://reclamapetelefon.ro/cum-alegi-bateria-de-chiuveta-potrivita-pentru-bucataria-ta/ ; image: https://reclamapetelefon.ro/wp-content/uploads/2026/02/Cum-alegi-bateria-de-chiuveta-potrivita-pentru-bucataria-ta.jpg
+- `tiles-2.jpg` — source page: https://www.realgres.ru/keramogranit-cedar-keratile/ ; image: https://www.realgres.ru/image/cache/catalog/Spain/Keratile/Cedar/3-0x0.jpg
+- `tiles.webp` — source page: https://littlehomegems.com/blog/marble-bathroom-looks/ ; image: https://littlehomegems.com/img/image0_marble-bathroom-ideas_freestanding-marble-bathtub.webp
+- `washing-2.jpg` — source page: https://es.vecteezy.com/foto/50048967-detalle-de-un-industrial-lavado-maquina ; image: https://static.vecteezy.com/system/resources/thumbnails/050/979/654/small/open-empty-washing-machine-showing-its-stainless-steel-drum-photo.jpg
+- `washing.jpg` — source page: https://mattsplumbingpros.com/blogs/ ; image: https://mattsplumbingpros.com/wp-content/uploads/washer_laundry_room.jpg

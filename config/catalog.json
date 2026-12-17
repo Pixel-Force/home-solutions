@@ -1,0 +1,648 @@
+{
+  "demo_notice": "DEMO catalogue \u2014 sample categories, products and brands. Replace with verified data before launch.",
+  "categories": [
+    {
+      "slug": "gas-stoves-hobs",
+      "name": "Gas Stoves & Hobs",
+      "image": "gas-hob.jpg",
+      "short": "Precision burners and elegant cooktops for everyday cooking and statement kitchens.",
+      "subcategories": [
+        "Built-in hobs and freestanding ranges"
+      ],
+      "guide": "Choose burner count by how you cook: 3\u20134 burners suit most families, 5 burners help when large pots are routine. Check cut-out size, gas type and ignition before ordering."
+    },
+    {
+      "slug": "gas-geysers",
+      "name": "Gas Geysers",
+      "image": "geyser-gas.jpg",
+      "short": "Instant hot water solutions for bathrooms and kitchens.",
+      "subcategories": [
+        "Instant and storage gas water heating"
+      ],
+      "guide": "Match capacity to simultaneous outlets. Confirm gas pressure, ventilation and installation location with your plumber before selecting a model."
+    },
+    {
+      "slug": "electric-geysers",
+      "name": "Electric Geysers",
+      "image": "geyser-electric.jpg",
+      "short": "Reliable stored hot water with clean, simple operation.",
+      "subcategories": [
+        "Storage electric water heaters"
+      ],
+      "guide": "Size by household: smaller tanks for a single bathroom, larger capacities for family use. Check element rating and available electrical load."
+    },
+    {
+      "slug": "kitchen-hoods",
+      "name": "Kitchen Hoods",
+      "image": "hood.jpg",
+      "short": "Powerful extraction that keeps the kitchen fresh and clear.",
+      "subcategories": [
+        "Wall, island and under-cabinet hoods"
+      ],
+      "guide": "Hood width should match or exceed hob width. Ducted extraction performs best where a duct route exists; recirculation needs carbon filters."
+    },
+    {
+      "slug": "kitchen-sinks",
+      "name": "Kitchen Sinks",
+      "image": "sink.jpg",
+      "short": "Deep, durable sinks and fittings designed for daily use.",
+      "subcategories": [
+        "Single, double and farmhouse sinks"
+      ],
+      "guide": "Measure cabinet width and counter depth first. Undermount, top-mount and farmhouse styles each need different counter preparation."
+    },
+    {
+      "slug": "washing-machines",
+      "name": "Washing Machines",
+      "image": "washing.jpg",
+      "short": "Gentle, efficient laundry care for modern households.",
+      "subcategories": [
+        "Front-load and top-load laundry"
+      ],
+      "guide": "Capacity follows household size and bedding loads. Check door swing, drain position and water pressure at the installation point."
+    },
+    {
+      "slug": "tiles-ceramics",
+      "name": "Tiles & Ceramics",
+      "image": "tiles.webp",
+      "short": "Surfaces that bring architecture, light and texture together.",
+      "subcategories": [
+        "Floor, wall and feature tiles"
+      ],
+      "guide": "Order extra for cuts and future repairs from the same batch. Confirm finish, slip resistance and grout colour with a sample in your own light."
+    },
+    {
+      "slug": "sanitaryware",
+      "name": "Sanitaryware",
+      "image": "sanitary.jpg",
+      "short": "Bathroom pieces with calm lines and lasting finishes.",
+      "subcategories": [
+        "Vanities, basins, WCs and bath fittings"
+      ],
+      "guide": "Check rough-in measurements and water inlet positions before ordering. Coordinated finishes keep the room visually quiet."
+    }
+  ],
+  "brands": [
+    {
+      "slug": "aurelia",
+      "name": "Aurelia",
+      "mark": "A",
+      "description": "Kitchen cooking and extraction, presented as a demo brand entry to replace with a verified brand."
+    },
+    {
+      "slug": "nordhaus",
+      "name": "Nordhaus",
+      "mark": "N",
+      "description": "Water heating and laundry, presented as a demo brand entry to replace with a verified brand."
+    },
+    {
+      "slug": "velora",
+      "name": "Velora",
+      "mark": "V",
+      "description": "Sinks and bathroom fittings, presented as a demo brand entry to replace with a verified brand."
+    },
+    {
+      "slug": "casaline",
+      "name": "CasaLine",
+      "mark": "C",
+      "description": "Tiles, ceramics and sanitaryware, presented as a demo brand entry to replace with a verified brand."
+    }
+  ],
+  "products": [
+    {
+      "slug": "aurelia-5-burner-gas-hob",
+      "name": "Aurelia 5-Burner Built-In Gas Hob",
+      "category": "gas-stoves-hobs",
+      "brand": "aurelia",
+      "model": "AH-590",
+      "type": "Built-in hob",
+      "image": "gas-hob.jpg",
+      "gallery": [
+        "gas-stove.jpg",
+        "kitchen-2.webp"
+      ],
+      "summary": "A wide five-burner hob for family cooking, with a central high-output burner for large pots.",
+      "description": "A wide five-burner hob for family cooking, with a central high-output burner for large pots. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Five burners including central wok position",
+        "Cast-iron pan supports",
+        "Auto-ignition knobs",
+        "Easy-clean tempered surface"
+      ],
+      "specs": {
+        "Burners": "5",
+        "Width": "90 cm (sample)",
+        "Ignition": "Auto (sample)",
+        "Fuel": "Natural gas / LPG (confirm before order)"
+      },
+      "price": "Request Price",
+      "featured": true,
+      "newest_rank": 12
+    },
+    {
+      "slug": "aurelia-pro-gas-range",
+      "name": "Aurelia Pro Gas Range Cooker",
+      "category": "gas-stoves-hobs",
+      "brand": "aurelia",
+      "model": "AR-600",
+      "type": "Range cooker",
+      "image": "gas-stove.jpg",
+      "gallery": [
+        "gas-hob.jpg",
+        "cooking.jpg"
+      ],
+      "summary": "A statement range cooker pairing a generous hob with a large oven cavity.",
+      "description": "A statement range cooker pairing a generous hob with a large oven cavity. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Multi-burner hob",
+        "Large oven cavity",
+        "Heavy-duty grates",
+        "Stainless finish"
+      ],
+      "specs": {
+        "Width": "Sample specification",
+        "Oven": "Gas (sample)",
+        "Finish": "Stainless steel (sample)"
+      },
+      "price": "Request Price",
+      "featured": true,
+      "newest_rank": 11
+    },
+    {
+      "slug": "nordhaus-instant-gas-geyser",
+      "name": "Nordhaus Instant Gas Geyser",
+      "category": "gas-geysers",
+      "brand": "nordhaus",
+      "model": "NG-12",
+      "type": "Instant geyser",
+      "image": "geyser-gas.jpg",
+      "gallery": [
+        "bathroom-2.webp",
+        "sanitary-2.jpg"
+      ],
+      "summary": "Compact instant water heating for a bathroom or kitchen outlet.",
+      "description": "Compact instant water heating for a bathroom or kitchen outlet. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Instant heating",
+        "Compact wall-mount body",
+        "Digital temperature display",
+        "Low-pressure start (sample)"
+      ],
+      "specs": {
+        "Capacity": "12 L/min (sample)",
+        "Mounting": "Wall",
+        "Display": "Digital (sample)"
+      },
+      "price": "Request Price",
+      "featured": true,
+      "newest_rank": 10
+    },
+    {
+      "slug": "nordhaus-electric-storage-geyser",
+      "name": "Nordhaus Electric Storage Geyser",
+      "category": "electric-geysers",
+      "brand": "nordhaus",
+      "model": "NE-50",
+      "type": "Storage geyser",
+      "image": "geyser-electric.jpg",
+      "gallery": [
+        "bathroom-2.webp",
+        "tiles.webp"
+      ],
+      "summary": "Stored hot water with a clean cylindrical form for family bathrooms.",
+      "description": "Stored hot water with a clean cylindrical form for family bathrooms. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Storage tank design",
+        "Wall mounting",
+        "Temperature control",
+        "Insulated body (sample)"
+      ],
+      "specs": {
+        "Capacity": "50 L (sample)",
+        "Element": "Sample rating",
+        "Mounting": "Vertical wall"
+      },
+      "price": "Request Price",
+      "featured": true,
+      "newest_rank": 9
+    },
+    {
+      "slug": "aurelia-wall-kitchen-hood",
+      "name": "Aurelia Wall-Mount Kitchen Hood",
+      "category": "kitchen-hoods",
+      "brand": "aurelia",
+      "model": "AK-90",
+      "type": "Wall hood",
+      "image": "hood.jpg",
+      "gallery": [
+        "hood-2.jpg",
+        "kitchen-2.webp"
+      ],
+      "summary": "A slim stainless chimney hood that clears steam and cooking odours.",
+      "description": "A slim stainless chimney hood that clears steam and cooking odours. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Stainless chimney design",
+        "LED task lighting",
+        "Push-button controls",
+        "Washable filters (sample)"
+      ],
+      "specs": {
+        "Width": "90 cm (sample)",
+        "Extraction": "Sample airflow",
+        "Lighting": "LED"
+      },
+      "price": "Request Price",
+      "featured": true,
+      "newest_rank": 8
+    },
+    {
+      "slug": "aurelia-under-cabinet-hood",
+      "name": "Aurelia Under-Cabinet Hood",
+      "category": "kitchen-hoods",
+      "brand": "aurelia",
+      "model": "AK-60",
+      "type": "Under-cabinet hood",
+      "image": "hood-2.jpg",
+      "gallery": [
+        "hood.jpg",
+        "cooking.jpg"
+      ],
+      "summary": "Discreet extraction that tucks beneath wall cabinets.",
+      "description": "Discreet extraction that tucks beneath wall cabinets. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Space-saving profile",
+        "Twin fan design (sample)",
+        "Metal grease filters",
+        "Ducted or recirculating (confirm)"
+      ],
+      "specs": {
+        "Width": "60 cm (sample)",
+        "Installation": "Under cabinet"
+      },
+      "price": "Request Price",
+      "featured": false,
+      "newest_rank": 7
+    },
+    {
+      "slug": "velora-deep-kitchen-sink",
+      "name": "Velora Deep Single-Bowl Sink",
+      "category": "kitchen-sinks",
+      "brand": "velora",
+      "model": "VS-78",
+      "type": "Single bowl sink",
+      "image": "sink.jpg",
+      "gallery": [
+        "sink-2.jpg",
+        "kitchen-2.webp"
+      ],
+      "summary": "A deep single bowl with a high-arc mixer for large pots and trays.",
+      "description": "A deep single bowl with a high-arc mixer for large pots and trays. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Deep single bowl",
+        "High-arc mixer tap",
+        "Brushed finish",
+        "Sound-dampened base (sample)"
+      ],
+      "specs": {
+        "Bowl": "Single, deep (sample)",
+        "Finish": "Brushed steel (sample)"
+      },
+      "price": "Request Price",
+      "featured": true,
+      "newest_rank": 6
+    },
+    {
+      "slug": "velora-farmhouse-sink",
+      "name": "Velora Farmhouse Sink",
+      "category": "kitchen-sinks",
+      "brand": "velora",
+      "model": "VS-F90",
+      "type": "Farmhouse sink",
+      "image": "sink-2.jpg",
+      "gallery": [
+        "sink.jpg",
+        "cooking.jpg"
+      ],
+      "summary": "A classic apron-front sink that anchors a warm, traditional kitchen.",
+      "description": "A classic apron-front sink that anchors a warm, traditional kitchen. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Apron-front design",
+        "Generous double bowl",
+        "Countertop workspace",
+        "Timeless profile"
+      ],
+      "specs": {
+        "Style": "Farmhouse / apron front",
+        "Bowls": "Double (sample)"
+      },
+      "price": "Request Price",
+      "featured": false,
+      "newest_rank": 5
+    },
+    {
+      "slug": "nordhaus-front-load-washer",
+      "name": "Nordhaus Front-Load Washing Machine",
+      "category": "washing-machines",
+      "brand": "nordhaus",
+      "model": "NW-85",
+      "type": "Front-load washer",
+      "image": "washing.jpg",
+      "gallery": [
+        "washing-2.jpg",
+        "laundry.jpg"
+      ],
+      "summary": "Efficient front-load laundry care with a large, easy-load drum.",
+      "description": "Efficient front-load laundry care with a large, easy-load drum. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Large drum opening",
+        "Multiple wash programmes",
+        "Quiet operation (sample)",
+        "Child lock (sample)"
+      ],
+      "specs": {
+        "Capacity": "8.5 kg (sample)",
+        "Type": "Front load"
+      },
+      "price": "Request Price",
+      "featured": true,
+      "newest_rank": 4
+    },
+    {
+      "slug": "nordhaus-laundry-pair",
+      "name": "Nordhaus Laundry Pair",
+      "category": "washing-machines",
+      "brand": "nordhaus",
+      "model": "NW-PAIR",
+      "type": "Washer & dryer pair",
+      "image": "laundry.jpg",
+      "gallery": [
+        "washing.jpg",
+        "washing-2.jpg"
+      ],
+      "summary": "A coordinated washer and dryer arrangement for a dedicated laundry space.",
+      "description": "A coordinated washer and dryer arrangement for a dedicated laundry space. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Matched pair styling",
+        "Stacked or side-by-side (confirm)",
+        "Family-size drums",
+        "Clean white finish"
+      ],
+      "specs": {
+        "Configuration": "Pair (sample)",
+        "Finish": "White"
+      },
+      "price": "Request Price",
+      "featured": false,
+      "newest_rank": 3
+    },
+    {
+      "slug": "casaline-marble-look-tiles",
+      "name": "CasaLine Marble-Look Porcelain Tiles",
+      "category": "tiles-ceramics",
+      "brand": "casaline",
+      "model": "CT-M60",
+      "type": "Porcelain tile",
+      "image": "tiles.webp",
+      "gallery": [
+        "tiles-2.jpg",
+        "bathroom-2.webp"
+      ],
+      "summary": "Large-format marble-look porcelain for calm, light-filled rooms.",
+      "description": "Large-format marble-look porcelain for calm, light-filled rooms. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Marble-look veining",
+        "Large format options",
+        "Floor and wall use (confirm grade)",
+        "Polished finish (sample)"
+      ],
+      "specs": {
+        "Material": "Porcelain (sample)",
+        "Finish": "Polished (sample)",
+        "Use": "Floor / wall (confirm)"
+      },
+      "price": "Request Price",
+      "featured": true,
+      "newest_rank": 2
+    },
+    {
+      "slug": "casaline-vanity-sanitary-set",
+      "name": "CasaLine Vanity & Sanitary Set",
+      "category": "sanitaryware",
+      "brand": "casaline",
+      "model": "CS-V120",
+      "type": "Vanity set",
+      "image": "sanitary.jpg",
+      "gallery": [
+        "sanitary-2.jpg",
+        "bathroom-2.webp"
+      ],
+      "summary": "A coordinated vanity and sanitary arrangement with warm wood tones.",
+      "description": "A coordinated vanity and sanitary arrangement with warm wood tones. This is sample catalogue copy for the template \u2014 replace it with the verified description, dimensions and warranty terms for the real product before launch.",
+      "features": [
+        "Coordinated vanity unit",
+        "Countertop basins",
+        "Mirror pairing",
+        "Warm wood finish"
+      ],
+      "specs": {
+        "Unit": "Vanity with basins (sample)",
+        "Finish": "Wood tone (sample)"
+      },
+      "price": "Request Price",
+      "featured": false,
+      "newest_rank": 1
+    }
+  ],
+  "services": [
+    {
+      "slug": "retail",
+      "name": "Product Retail",
+      "image": "showroom.jpg",
+      "description": "Browse the catalogue, compare categories and confirm current pricing and availability on WhatsApp before you visit or order.",
+      "benefits": [
+        "Catalogue guidance",
+        "Price & availability confirmation",
+        "WhatsApp-first enquiries"
+      ]
+    },
+    {
+      "slug": "wholesale",
+      "name": "Wholesale Supply",
+      "image": "sanitary.jpg",
+      "description": "Bulk supply conversations for shops, dealers and project buyers, with category-wise quotations.",
+      "benefits": [
+        "Category-wise quotations",
+        "Bulk quantity discussion",
+        "Repeat-order support"
+      ]
+    },
+    {
+      "slug": "distribution",
+      "name": "Distribution",
+      "image": "tiles-2.jpg",
+      "description": "Distribution enquiries for businesses that want a dependable supply partner in their city or region.",
+      "benefits": [
+        "Regional supply discussion",
+        "Product range planning",
+        "Business-to-business terms"
+      ]
+    },
+    {
+      "slug": "consultation",
+      "name": "Product Consultation",
+      "image": "cooking.jpg",
+      "description": "Help choosing the right size, type and category for your kitchen, bathroom or laundry \u2014 before you spend.",
+      "benefits": [
+        "Size & fit guidance",
+        "Category comparisons",
+        "Budget-aware shortlists"
+      ]
+    },
+    {
+      "slug": "bulk-orders",
+      "name": "Bulk Orders",
+      "image": "laundry.jpg",
+      "description": "Structured bulk-order handling for builders, contractors and commercial buyers with a clear quote process.",
+      "benefits": [
+        "Itemised quote requests",
+        "Quantity-based pricing discussion",
+        "Single point of contact"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "group": "General Information",
+      "q": "What products do you offer?",
+      "a": "Gas stoves and hobs, gas and electric geysers, kitchen hoods, sinks, washing machines, tiles and sanitaryware. Replace this sample answer with your real range."
+    },
+    {
+      "group": "General Information",
+      "q": "How do I contact you fastest?",
+      "a": "WhatsApp is the fastest route \u2014 use any WhatsApp button on this site and your message will be pre-filled with the product you were viewing."
+    },
+    {
+      "group": "Products",
+      "q": "How do I choose the right size?",
+      "a": "Each category page includes a short selection guide. Send us your measurements on WhatsApp and we will help you shortlist."
+    },
+    {
+      "group": "Products",
+      "q": "Are specifications final?",
+      "a": "Specifications shown in this demo are samples. Always confirm dimensions, fuel type and fittings for the exact model before ordering."
+    },
+    {
+      "group": "Pricing",
+      "q": "Why do products say Request Price?",
+      "a": "Prices change with stock and market rates, so we confirm the current price on WhatsApp for the exact model and quantity."
+    },
+    {
+      "group": "Pricing",
+      "q": "Do you offer wholesale pricing?",
+      "a": "Yes \u2014 wholesale and bulk enquiries are handled through the Wholesale page and the quote form."
+    },
+    {
+      "group": "Wholesale",
+      "q": "Who can apply for wholesale supply?",
+      "a": "Retail shops, dealers, contractors, builders and commercial buyers. Tell us your city and estimated quantities."
+    },
+    {
+      "group": "Orders and Availability",
+      "q": "How do I place an order?",
+      "a": "Send an enquiry on WhatsApp or through the quote form. We confirm price and availability first \u2014 nothing is charged on this website."
+    },
+    {
+      "group": "Delivery",
+      "q": "Do you deliver?",
+      "a": "Replace this sample answer with your real delivery areas, charges and timelines before launch."
+    },
+    {
+      "group": "Contact and Support",
+      "q": "What are your business hours?",
+      "a": "See the footer and contact page \u2014 hours are set in one config file and update everywhere."
+    }
+  ],
+  "gallery": [
+    {
+      "image": "hero-kitchen.webp",
+      "filter": "Kitchen",
+      "caption": "Marble-look kitchen island and cabinetry"
+    },
+    {
+      "image": "kitchen-2.webp",
+      "filter": "Kitchen",
+      "caption": "Bright white kitchen with island seating"
+    },
+    {
+      "image": "gas-hob.jpg",
+      "filter": "Products",
+      "caption": "Gas hob burners with blue flame"
+    },
+    {
+      "image": "gas-stove.jpg",
+      "filter": "Products",
+      "caption": "Professional-style gas range cooker"
+    },
+    {
+      "image": "hood.jpg",
+      "filter": "Products",
+      "caption": "Stainless wall-mount kitchen hood"
+    },
+    {
+      "image": "sink.jpg",
+      "filter": "Kitchen",
+      "caption": "Kitchen sink and high-arc mixer tap"
+    },
+    {
+      "image": "washing.jpg",
+      "filter": "Products",
+      "caption": "Front-load washing machine"
+    },
+    {
+      "image": "laundry.jpg",
+      "filter": "Laundry",
+      "caption": "Coordinated laundry room arrangement"
+    },
+    {
+      "image": "tiles.webp",
+      "filter": "Bathroom",
+      "caption": "Marble-look bathroom surfaces"
+    },
+    {
+      "image": "bathroom-2.webp",
+      "filter": "Bathroom",
+      "caption": "Spa-style bathroom with freestanding tub"
+    },
+    {
+      "image": "sanitary.jpg",
+      "filter": "Showroom",
+      "caption": "Vanity and sanitaryware display"
+    },
+    {
+      "image": "showroom.jpg",
+      "filter": "Showroom",
+      "caption": "Appliance and home solutions showroom"
+    },
+    {
+      "image": "cooking.jpg",
+      "filter": "Kitchen",
+      "caption": "Cooking in a modern home kitchen"
+    },
+    {
+      "image": "sanitary-2.jpg",
+      "filter": "Bathroom",
+      "caption": "Freestanding bath by a garden window"
+    },
+    {
+      "image": "tiles-2.jpg",
+      "filter": "Tiles",
+      "caption": "Large-format floor tiles in a living space"
+    },
+    {
+      "image": "sink-2.jpg",
+      "filter": "Kitchen",
+      "caption": "Farmhouse sink in a country kitchen"
+    }
+  ],
+  "testimonials": []
+}
