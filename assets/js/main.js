@@ -126,11 +126,3 @@ $$("form[data-wa-form]").forEach(function(form){
 /* Year */
 $$("[data-year]").forEach(function(el){el.textContent=new Date().getFullYear();});
 })();
-
-/* Published build: images embedded as data URIs */
-(function(){var D=window.IMAGE_DATA||{};function fix(el){var s=el.getAttribute&&el.getAttribute('src');if(s){var m=s.match(/assets\/images\/([^/?#]+)$/);if(m&&D[m[1]])el.setAttribute('src',D[m[1]]);}
- var st=el.getAttribute&&el.getAttribute('style');if(st&&st.indexOf('assets/images/')>-1){el.setAttribute('style',st.replace(/assets\/images\/([A-Za-z0-9._-]+)/g,function(_,n){return D[n]||_;}));}}
-function fixAll(root){if(root.querySelectorAll){root.querySelectorAll('img,[style]').forEach(fix);}if(root.nodeType===1)fix(root);}
-fixAll(document);
-new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1)fixAll(n);});});}).observe(document.documentElement,{childList:true,subtree:true});
-})();

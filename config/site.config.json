@@ -1,18 +1,18 @@
 {
-  "demo_notice": "DEMO TEMPLATE \u2014 replace every value in this file with the client's real business details before launch.",
+  "demo_notice": "Sample website built by Pixel Force — Nova Home Solutions is a demo brand. Contact Pixel Force on WhatsApp for a free demo for your business.",
   "business_name": "Nova Home Solutions",
   "logo_text": "NOVA",
   "logo_suffix": "Home Solutions",
   "tagline": "Quality Products. Smarter Living. Better Solutions.",
-  "description": "Premium home appliances, kitchen equipment, tiles, sanitaryware and wholesale supply \u2014 presented in a catalogue built for enquiries.",
-  "announcement": "Wholesale & retail enquiries welcome",
-  "phone_display": "+92 300 0000000",
-  "phone_tel": "+923000000000",
-  "whatsapp_number": "923000000000",
-  "email": "hello@example.com",
-  "address": "[Your Street Address], [Your City], Pakistan",
-  "city": "[Your City]",
-  "hours": "Mon\u2013Sat, 9:00 AM \u2013 8:00 PM",
+  "description": "Premium home appliances, kitchen equipment, tiles, sanitaryware and wholesale supply — presented in a catalogue built for enquiries.",
+  "announcement": "Sample website by Pixel Force · Wholesale & retail enquiries welcome",
+  "phone_display": "+92 320 4783912",
+  "phone_tel": "+923204783912",
+  "whatsapp_number": "923204783912",
+  "email": "",
+  "address": "Lahore, Pakistan",
+  "city": "Lahore",
+  "hours": "Mon–Sat, 9:00 AM – 8:00 PM",
   "base_url": "https://pixel-force.github.io/home-solutions/",
   "colors": {
     "primary": "#101B2A",
@@ -29,9 +29,9 @@
     "body": "Inter"
   },
   "socials": {
-    "facebook": "https://facebook.com/",
-    "instagram": "https://instagram.com/",
-    "youtube": "https://youtube.com/"
+    "facebook": "",
+    "instagram": "",
+    "youtube": ""
   },
   "show_testimonials": false,
   "hero_image": "hero-kitchen.webp",
